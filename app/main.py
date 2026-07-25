@@ -48,6 +48,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
+        "127.0.0.1:8000",
+        "https://job-app-mu-silk.vercel.app/"
     ],
     allow_credentials=True,
     allow_methods=["*"],
