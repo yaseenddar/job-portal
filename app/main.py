@@ -53,7 +53,12 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-# --- API Endpoints --- 
+# --- API Endpoints ---
+# @app.get("/")
+@app.get("/")
+def root():
+    return {"message": "Hello from FastAPI on Vercel"}
+ 
 @app.get("/api/health")
 def health_check():
     return {"status": "ok", "service": "JobConnect API"}
