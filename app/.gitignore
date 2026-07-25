@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+
+# Vercel
+.vercel
+
+# Environment
+.env
+.env.local
