@@ -49,7 +49,8 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "127.0.0.1:8000",
-        "https://job-app-mu-silk.vercel.app/"
+        "https://job-app-mu-silk.vercel.app/",
+        "https://job-app-beige-ten.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
