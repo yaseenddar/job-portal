@@ -48,9 +48,11 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3000",
-        "127.0.0.1:8000",
-        "https://job-app-mu-silk.vercel.app/",
-        "https://job-app-beige-ten.vercel.app"
+        "http://127.0.0.1:3000",      # Added local Next.js IP variant
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",      # Added http:// prefix
+        "https://job-app-mu-silk.vercel.app",
+        "https://job-app-beige-ten.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
