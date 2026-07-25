@@ -53,7 +53,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-# --- API Endpoints ---
+# --- API Endpoints --- 
 @app.get("/api/health")
 def health_check():
     return {"status": "ok", "service": "JobConnect API"}
